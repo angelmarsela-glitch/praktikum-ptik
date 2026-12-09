@@ -1,6 +1,13 @@
 # Praktikum PTIK
+
 Nama	: ANGEL MARSELA IONIA BR BUKIT
 NIM	:2605112101
- 
+
 ## Deskripsi
-Repository latihan Git dan GitHub untuk mata kuliah PTIK.
+
+\- Pertemuan ini: belajar dasar Git
+
+\- Target: memahami add, commit, log, dan push
+
+
+
